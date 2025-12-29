@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"> <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="menu.css"> 
+   <link rel="website icon" type="png" href="images/logo.png">
+  <title>Desserts - Bamboo Asian Cuisine</title>
+<body>
+</head>
+  <div class="themed-container" style="background-color: #519265; padding: 15px">
+    <div class="container-fluid">
+      <div class="header-container">
+         <div class="logo-container">
+			  <a href="index.html">
+				<img src="images/logo.png" alt="Bamboo Asian Cuisine Logo" class="logo">
+				</a>
+			  </div>
+        <div class="title-container">
+          <h1>Bamboo Asian Cuisine - Desserts </h1>
+        </div>
+         <a href="cart.html">
+			  <!-- Cart Icon on the right -->
+			  <i class="fas fa-shopping-cart cart-icon"></i>
+			</a>
+      </div>
+    </div> 
+	</div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownFood" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Food
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownFood">
+                        <li><a class="dropdown-item" href="Food.html">All</a></li>
+                        <li><a class="dropdown-item" href="Starters.html">Starters</a></li>
+                        <li><a class="dropdown-item" href="Salads.html">Salads</a></li>
+                        <li><a class="dropdown-item" href="Curries.html">Curries</a></li>
+                        <li><a class="dropdown-item" href="Rices.html">Rices</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMainCourses" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Main Courses
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownMainCourses">
+                        <li><a class="dropdown-item" href="MainCourses.html">All</a></li>
+                        <li><a class="dropdown-item" href="Chicken.html">Chicken</a></li>
+                        <li><a class="dropdown-item" href="Beef.html">Beef</a></li>
+                        <li><a class="dropdown-item" href="Seafood.html">Seafood</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Dessert.html">Desserts</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Drinks.html">Drinks</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownContact" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Contact Us
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownContact">
+                        <li><a class="dropdown-item" href="Reservation.html">Reservation</a></li>
+                        <li><a class="dropdown-item" href="Hiring.html">Hiring</a></li>
+                        <li><a class="dropdown-item" href="Feedback.html">Feedback</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+<div class="container mt-4">
+ <div class="row">
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Desserts/Dynamite Cookie.png" class="card-img-top" alt="Dessert 1">
+          <div class="card-body">
+            <h5 class="card-title">Dynamite Cookie</h5>
+            <p class="card-text">Crispy as a cookie and soft as a chocolate cake stuffed with Belgian Chocolate and anything else you can imagine, it is heaven in a pan...</p>
+            <p><strong>7.5 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(1)">-</button>
+                <span id="quantity1">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(1)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Dynamite Cookie', 7.5, 1)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Desserts/Chocolate Chip Skillet Cookie.png" class="card-img-top" alt="Dessert 2">
+          <div class="card-body">
+            <h5 class="card-title">Chocolate Chip Skillet Cookie</h5>
+            <p class="card-text">Cookie dough mixed with more than 1/2 pound of fresh from the oven & cream.</p>
+            <p><strong>5.5 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(2)">-</button>
+                <span id="quantity2">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(2)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Chocolate Chip Skillet Cookie', 5.5, 2)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Desserts/Bamboo’s Chocolate Fondant.png" class="card-img-top" alt="Dessert 3">
+          <div class="card-body">
+            <h5 class="card-title">Bamboo’s Chocolate Fondant</h5>
+            <p class="card-text">Our Famous Homemade cake made with premium Belgian chocolate, served with vanilla ice cream & chocolate sauce.</p>
+            <p><strong>6.5 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(3)">-</button>
+                <span id="quantity3">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(3)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Bamboo’s Chocolate Fondant', 6.5, 3)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+	  </div>
+ 
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Desserts/Bread Pudding Soufflé .png" class="card-img-top" alt="Dessert 4">
+          <div class="card-body">
+            <h5 class="card-title">Bread Pudding Soufflé </h5>
+            <p class="card-text"> Oven baked marinated brioche in warm caramel, finished tableside with vanilla ice cream. </p>
+            <p><strong>6.5 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(4)">-</button>
+                <span id="quantity4">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(4)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Bread Pudding Soufflé',6.5, 4)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Desserts/Banana Fritters.png" class="card-img-top" alt="Dessert 5">
+          <div class="card-body">
+            <h5 class="card-title">Banana Fritters</h5>
+            <p class="card-text"> A delicious traditional Chinese treat made of deep fried creamy banana & served with Vanilla ice cream.</p>
+            <p><strong>5 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(5)">-</button>
+                <span id="quantity5">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(5)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Banana Fritters', 5, 5)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+	  </div>
+ </div>
+</div>
+
+<footer>
+  <div class="container d-flex justify-content-between align-items-center">
+	<a href="https://wa.me/81131400" target="_blank" class="btn btn-link">
+        <i class="fab fa-whatsapp" style="font-size: 32px; 	color: white;"></i>
+    </a>
+    <a href="https://www.instagram.com/bamboolebanon" target="_blank">
+      <i class="fab fa-instagram" style="font-size: 30px; color: white;"></i>
+    </a>
+    <a href="https://www.facebook.com/bamboolebanon" target="_blank" class="ms-3">
+      <i class="fab fa-facebook" style="font-size: 30px; color: white;"></i>
+    </a>
+    <p class="mx-auto mb-0">&copy; COPYRIGHTS @ Joy Al Ahel 2024 Bamboo Asian Cuisine.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+<script>
+    let quantities = {};
+	for (let i=1; i<=5; i++)
+	{ quantities[i]=0;}
+	
+    function increaseQuantity(saladId) {
+      quantities[saladId]++;
+      document.getElementById("quantity" + saladId).innerText = quantities[saladId];
+    }
+	
+    function decreaseQuantity(saladId) {
+      if (quantities[saladId] > 0) {
+        quantities[saladId]--;
+        document.getElementById("quantity" + saladId).innerText = quantities[saladId];
+      }
+    }
+  // Add to cart function
+function addToCart(saladName, price, saladId) {
+    let quantity = quantities[saladId];
+    if (quantity > 0) {
+        // Create a cart item object
+        const cartItem = { name: saladName, price: price, quantity: quantity };
+
+        // Retrieve existing cart from localStorage or create a new one
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+        // Add the new item to the cart
+        cart.push(cartItem);
+
+        // Save the updated cart back to localStorage
+        localStorage.setItem('cart', JSON.stringify(cart));
+
+        alert(quantity + " " + saladName + "(s) added to the cart. Total: $" + (quantity * price).toFixed(2));
+        
+        // Reset quantity after adding to cart
+        quantities[saladId] = 0; // Reset quantity after adding to cart
+        document.getElementById("quantity" + saladId).innerText = quantities[saladId]; // Update display
+    } else {
+        alert("Please select a quantity before adding to the cart.");
+    }
+}
+</script>
+</body>
+</html>

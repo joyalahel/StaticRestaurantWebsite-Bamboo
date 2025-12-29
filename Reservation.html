@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation - Bamboo Asian Cuisine</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"> <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"> <!-- Flatpickr CSS -->
+	<link rel="website icon" type="png" href="images/logo.png">
+	<link rel="stylesheet" href="menu.css">
+    <style>
+.reservation-container {
+    background-color: rgba(255, 255, 255, 0.8); /* Light background with transparency */
+    border-radius: 10px; 
+    padding: 30px; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    margin-top: 40px; 
+}
+
+.reservation-container h2 {
+    color: #506b4e; 
+    font-family: 'Georgia', serif; 
+    margin-bottom: 20px;
+}
+
+.reservation-container .form-label {
+    font-weight: bold; /* Bold labels for better readability */
+}
+
+.reservation-container .form-control {
+    border-radius: 5px;
+    border: 1px solid #506b4e;
+}
+
+.reservation-container .form-control:focus {
+    border-color: #519265; 
+    box-shadow: 0 0 5px rgba(81, 146, 101, 0.5); /* Subtle glow effect */
+}
+
+
+.reservation-container .btn {
+    background: linear-gradient(90deg, #506b4e, #519265); /* Gradient background */
+    color: white; 
+    border: none; 
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px; 
+    font-weight: bold;
+    transition: background 0.3s, transform 0.3s; /* Smooth transition for background and transform */
+}
+
+.reservation-container .btn:hover {
+    background: linear-gradient(90deg, #519265, #506b4e); /* Reverse gradient on hover */
+    transform: scale(1.05); /* Slightly enlarge the button on hover */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Add shadow on hover */
+}	  																														
+.reservation-container .form-control[type="date"] {
+    background-color: #f8f9fa;
+    border: 1px solid #506b4e;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px; 
+    transition: border-color 0.3s, box-shadow 0.3s; /* Smooth transition */
+}
+
+.reservation-container .form-control[type="date"]:focus {
+    border-color: #519265;
+    box-shadow: 0 0 5px rgba(81, 146, 101, 0.5); /* Subtle glow effect */
+}
+
+.flatpickr-calendar {
+    background-color: #ffffff; /* Background color of the calendar */
+    border: 1px solid #506b4e; /* Border color of the calendar */
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Shadow for depth */
+}
+
+.flatpickr-day {
+    color: #333; 
+}
+
+.flatpickr-day:hover {
+    background-color: #f0f0f0; 
+}
+
+.flatpickr-day.selected {
+    background-color: #506b4e; /* Background color for selected day */
+    color: #ffffff; /* Text color for selected day */
+}
+
+.flatpickr-day.today {
+    background-color: #e0f7e0; /* Background color for today's date */
+    color: #506b4e; /* Text color for today's date */
+}
+
+.flatpickr-month {
+    background-color: #506b4e; /* Background color for the month header */
+    color: #ffffff; /* Text color for the month header */
+}
+
+.flatpickr-prev-month, .flatpickr-next-month {
+    color: #ffffff; /* Color for the navigation arrows */
+}
+
+.flatpickr-weekday {
+    color: #506b4e; /* Text color for the weekday labels */
+    font-weight: bold; /* Bold weekday labels */	
+}
+
+.flatpickr-time {
+    background-color: #ffffff; /* Background color of the time picker */
+    border: 1px solid #506b4e; /* Border color of the time picker */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Shadow for depth */
+}
+
+.flatpickr-time .flatpickr-input {
+    color: #333; /* Text color for time input */
+    border: 1px solid #506b4e; /* Border color for time input */
+    border-radius: 5px; /* Rounded corners for time input */
+    padding: 10px; /* Padding for input */
+    transition: border-color 0.3s, box-shadow 0.3s; /* Smooth transition */
+}
+
+.flatpickr-time .flatpickr-input:focus {
+    border-color: #519265; /* Lighter green on focus */
+    box-shadow: 0 0 5px rgba(81, 146, 101, 0.5); /* Subtle glow effect */
+}
+
+.flatpickr-time .flatpickr-time-list {
+    background-color: #ffffff; /* Background color for the time list */
+    border: 1px solid #506b4e; /* Border color for the time list */
+    border-radius: 8px; /* Rounded corners for the time list */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Shadow for depth */
+    margin-top: 5px; /* Space between input and time list */
+}
+
+.flatpickr-time .flatpickr-time-list li {
+    color: #333; /* Default text color for time options */
+    padding: 10px; /* Padding for time options */
+    transition: background-color 0.3s; /* Smooth transition for hover */
+}
+
+.flatpickr-time .flatpickr-time-list li:hover {
+    background-color: #e8f5e9; /* Light green background on hover */
+    cursor: pointer; /* Pointer cursor on hover */
+}
+
+.flatpickr-time .flatpickr-time-list li.selected {
+    background-color: #66bb6a; /* Background color for selected time */
+    color: #ffffff; /* Text color for selected time */
+    font-weight: bold; /* Bold text for selected time */
+}
+
+.btn-success {
+  background-color: #556853;
+  border-color: #556853	; 
+  color: #fff; 
+}
+
+.btn-success:hover {
+  background-color: #687966; 
+  border-color: #687966; 
+}
+
+</style>
+</head>
+<body>
+    <div class="themed-container" style="background-color: #519265; padding: 15px">
+        <div class="container-fluid">
+            <div class="header-container">
+               <div class="logo-container">
+			  <a href="index.html">
+				<img src="images/logo.png" alt="Bamboo Asian Cuisine Logo" class="logo">
+				</a>
+			  </div>
+                <div class="title-container">
+                    <h1>Bamboo Asian Cuisine - Reservation</h1>
+                </div>
+               <a href="cart.html">
+			  <!-- Cart Icon on the right -->
+			  <i class="fas fa-shopping-cart cart-icon"></i>
+			</a>
+            </div>
+        </div>
+    </div>
+	
+ <header>
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownFood" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Food
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownFood">
+                        <li><a class="dropdown-item" href="Food.html">All</a></li>
+                        <li><a class="dropdown-item" href="Starters.html">Starters</a></li>
+                        <li><a class="dropdown-item" href="Salads.html">Salads</a></li>
+                        <li><a class="dropdown-item" href="Curries.html">Curries</a></li>
+                        <li><a class="dropdown-item" href="Rices.html">Rices</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMainCourses" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Main Courses
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownMainCourses">
+                        <li><a class="dropdown-item" href="MainCourses.html">All</a></li>
+                        <li><a class="dropdown-item" href="Chicken.html">Chicken</a></li>
+                        <li><a class="dropdown-item" href="Beef.html">Beef</a></li>
+                        <li><a class="dropdown-item" href="Seafood.html">Seafood</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Dessert.html">Desserts</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Drinks.html">Drinks</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownContact" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Contact Us
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownContact">
+                        <li><a class="dropdown-item" href="Reservation.html">Reservation</a></li>
+                        <li><a class="dropdown-item" href="Hiring.html">Hiring</a></li>
+                        <li><a class="dropdown-item" href="Feedback.html">Feedback</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+       <div class="container text-center mt-4">
+    <a href="https://www.facebook.com/bamboolebanon" target="_blank" class="btn btn-link">
+        <i class="fab fa-facebook" style="font-size: 40px; color: #948473;"></i>
+    </a>
+    <a href="https://www.instagram.com/bamboolebanon" target="_blank" class="btn btn-link">
+        <i class="fab fa-instagram" style="font-size: 40px; color: #948473;"></i>
+    </a>
+    <a href="https://www.twitter.com/bamboolebanon" target="_blank" class="btn btn-link">
+        <i class="fab fa-twitter" style="font-size: 40px; color: #948473;"></i>
+	</a>
+    <a href="https://wa.me/81131400" target="_blank" class="btn btn-link">
+        <i class="fab fa-whatsapp" style="font-size: 40px; 	color: #948473;"></i>
+    </a>
+    <a href="https://www.snapchat.com/add/bamboolebanon" target="_blank" class="btn btn-link">
+        <i class="fab fa-snapchat-ghost" style="font-size: 40px; color: #948473;"></i>
+    </a>
+    <a href="https://www.tiktok.com/@bamboolebanon" target="_blank" class="btn btn-link">
+        <i class="fab fa-tiktok" style="font-size: 40px; color: #948473;"></i>
+    </a>
+ </div>
+    <div class="container reservation-container">
+        <h2 class="text-center">Make a Reservation</h2>
+        <form>
+            <div class="mb-3 w-100">
+                <label for="res-name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="res-name" required>
+            </div>
+            <div class="mb-3 w-100">
+			 <label for="res-email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="res-email" required>
+            </div>
+            <div class="mb-3 w-100">
+                <label for="res-date" class="form-label">Reservation Date</label>
+                <input type="text" id="reservation-date" class="form-control" placeholder="Select Date" required>
+            </div>
+            <div class="mb-3 w-100">
+                <label for="res-time" class="form-label">Reservation Time</label>
+            <input type="text" id="reservation-time" class="form-control" placeholder="Select Time" required>
+            </div>
+            <div class="mb-3 w-100">
+                <label for="res-guests" class="form-label">Number of Guests</label>
+                <input type="number" class="form-control" id="res-guests" min="1" required>
+            </div>
+            <button type="submit" class="btn">Reserve</button>
+        </form>
+    </div>
+	
+<footer>
+  <div class="container d-flex justify-content-between align-items-center">
+	<a href="https://wa.me/81131400" target="_blank" class="btn btn-link">
+        <i class="fab fa-whatsapp" style="font-size: 32px; 	color: white;"></i>
+    </a>
+    <a href="https://www.instagram.com/bamboolebanon" target="_blank">
+      <i class="fab fa-instagram" style="font-size: 30px; color: white;"></i>
+    </a>
+    <a href="https://www.facebook.com/bamboolebanon" target="_blank" class="ms-3">
+      <i class="fab fa-facebook" style="font-size: 30px; color: white;"></i>
+    </a>
+    <p class="mx-auto mb-0">&copy; COPYRIGHTS @ Joy Al Ahel 2024 Bamboo Asian Cuisine.</p>
+  </div>
+</footer>
+   
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script>
+    // Initialize Flatpickr for the date input
+    flatpickr("#reservation-date", {
+        dateFormat: "Y-m-d", // Format for the date
+        minDate: "today", // Disable past dates
+        locale: {
+            firstDayOfWeek: 1 // Start week on Monday
+        }
+    });
+
+    // Initialize Flatpickr for the time input
+    flatpickr("#reservation-time", {
+        enableTime: true, // Enable time selection
+        noCalendar: true, // Disable calendar
+        dateFormat: "H:i", // Format for the time
+        time_24hr: true, // Use 24-hour format
+        minuteIncrement: 15, // Increment time by 15 minutes
+        onChange: function(selectedDates, dateStr) {
+            // Update the input field with the selected time
+            document.getElementById("reservation-time").value = dateStr;
+        }
+    });
+	 function toggleApplicationForm() {
+                const form = document.getElementById('applicationForm');
+                form.style.display = form.style.display === 'none' || form.style.display === '' ? 'block' : 'none';
+            }
+</script>
+</body>
+</html>

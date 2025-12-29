@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"> <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="menu.css"> 
+   <link rel="website icon" type="png" href="images/logo.png">
+  <title>Beef - Bamboo Asian Cuisine</title>
+</head>
+<body>
+<div class="themed-container" style="background-color: #519265; padding: 15px">
+    <div class="container-fluid">
+     <div class="header-container">
+        <div class="logo-container">
+			  <a href="index.html">
+				<img src="images/logo.png" alt="Bamboo Asian Cuisine Logo" class="logo">
+				</a>
+			  </div>
+        <div class="title-container">
+          <h1>Bamboo Asian Cuisine - Beef </h1>
+        </div>
+         <a href="cart.html">
+			  <!-- Cart Icon on the right -->
+			  <i class="fas fa-shopping-cart cart-icon"></i>
+			</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownFood" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Food
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownFood">
+                        <li><a class="dropdown-item" href="Food.html">All</a></li>
+                        <li><a class="dropdown-item" href="Starters.html">Starters</a></li>
+                        <li><a class="dropdown-item" href="Salads.html">Salads</a></li>
+                        <li><a class="dropdown-item" href="Curries.html">Curries</a></li>
+                        <li><a class="dropdown-item" href="Rices.html">Rices</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMainCourses" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Main Courses
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownMainCourses">
+                        <li><a class="dropdown-item" href="MainCourses.html">All</a></li>
+                        <li><a class="dropdown-item" href="Chicken.html">Chicken</a></li>
+                        <li><a class="dropdown-item" href="Beef.html">Beef</a></li>
+                        <li><a class="dropdown-item" href="Seafood.html">Seafood</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Dessert.html">Desserts</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Drinks.html">Drinks</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownContact" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Contact Us
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownContact">
+                        <li><a class="dropdown-item" href="Reservation.html">Reservation</a></li>
+                        <li><a class="dropdown-item" href="Hiring.html">Hiring</a></li>
+                        <li><a class="dropdown-item" href="Feedback.html">Feedback</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+  <div class="container-fluid themed-container text-center">
+
+  <div class="container mt-4">
+    <div class="row">
+     
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Mongolian Beef.jpg" class="card-img-top" alt="Beef Main Course 1">
+          <div class="card-body">
+            <h5 class="card-title">Mongolian Beef <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">This traditional recipe from the Mongolian Region of china is prepared with caramelized beef & spring onions.</p>
+            <p><strong>19.5 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(1)">-</button>
+                <span id="quantity1">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(1)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Mongolian Beef', 19.5, 1)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Spicy Mongolian Beef.jpg" class="card-img-top" alt="Beef Main Course 2">
+          <div class="card-body">
+            <h5 class="card-title">Spicy Mongolian Beef <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">Stripes of beef marinated in an oyster winesauce and spring onions.</p>
+            <p><strong>19.5 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(2)">-</button>
+                <span id="quantity2">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(2)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart ('Spicy Mongolian Beef', 19.5, 2)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Beef with Brocolli.jpg" class="card-img-top" alt="Beef Main Course 3">
+          <div class="card-body">
+            <h5 class="card-title">Beef with Brocolli <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">Stir-Fried Beef Broccoli, tossed With Garlic And Ginger.</p>
+            <p><strong>19 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(3)">-</button>
+                <span id="quantity3">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(3)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Beef with Brocolli', 19, 3)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+		</div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Beef with Bamboo Shoot.jpg" class="card-img-top" alt="Beef Main Course 4">
+          <div class="card-body">
+            <h5 class="card-title">Beef with Bamboo Shoot <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">This is a chinese stir fry dish, Beef, green peppers and bamboo shoots are cut into thin strips and cooked in soy flavoured sauce with a touch of oyster sauce.</p>
+            <p><strong>19 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(4)">-</button>
+                <span id="quantity4">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(4)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Beef with Bamboo Shoot', 19, 4)">Add to Cart</button>
+            </div>
+          </div>	
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Ginger Beef.jpg" class="card-img-top" alt="Beef Main Course 5">
+          <div class="card-body">
+            <h5 class="card-title">Ginger Beef <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">Stir fry crisp on a wok , glazed in ginger and spices.</p>
+            <p><strong>18 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(5)">-</button>
+                <span id="quantity5">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(5)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Ginger Beef', 18, 5)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+		</div>
+		
+	    <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Beef with Oyster Sauce.jpg" class="card-img-top" alt="Beef Main Course 6">
+          <div class="card-body">
+            <h5 class="card-title">Beef with Oyster Sauce <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">Stir-Fried Beef Served with Mix Vegetables, tossed With Oyster Sauce.</p>
+            <p><strong>18 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(6)">-</button>
+                <span id="quantity6">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(6)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Beef with Oyster Sauce', 18, 6)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+		</div>
+		
+		 <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Beef with Hoisin.jpg" class="card-img-top" alt="Beef Main Course 7">
+          <div class="card-body">
+            <h5 class="card-title">Beef with Hoisin <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">Stir Fried Beef, mix vegetables marinated in our chef special hoisin gravy.</p>
+            <p><strong>19 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(7)">-</button>
+                <span id="quantity7">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(7)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Beef with Hoisin', 19, 7)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+		</div>
+		
+		 <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Szechuan Beef.jpg" class="card-img-top" alt="Beef Main Course 8">
+          <div class="card-body">
+            <h5 class="card-title">Szechuan Beef <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">Thin slices of meat served in Bamboo’s sizzling Szechuan Beef.</p>
+            <p><strong>18 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(8)">-</button>
+                <span id="quantity8">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(8)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Szechuan Beef', 18, 8)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+		</div>
+		
+		 <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Crispy Chilly Beef.jpg" class="card-img-top" alt="Beef Main Course 9">
+          <div class="card-body">
+            <h5 class="card-title">Crispy Chilly Beef <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">Crispy Stir Fried Beef, served with hot chilly Sauce.</p>
+            <p><strong>18 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(9)">-</button>
+                <span id="quantity9">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(9)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Crispy Chilly Beef', 18, 9)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+		</div>
+		
+		 <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Beef with Peanut Butter.jpg" class="card-img-top" alt="Beef Main Course 10">
+          <div class="card-body">
+            <h5 class="card-title">Beef with Peanut Butter <img src="images/Thailand.png" alt="Thailand Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;	"></h5>
+            <p class="card-text">Stir Fried Shredded Beef Served with Thai Peanut Sauce.</p>
+            <p><strong>18 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(10)">-</button>
+                <span id="quantity10">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(10)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Beef with Peanut Butter', 18, 10)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+		</div>
+		
+		 <div class="col-md-4">
+        <div class="card">
+          <img src="images/Beef/Jing-do Beef.jpg" class="card-img-top" alt="Beef Main Course 11">
+          <div class="card-body">
+            <h5 class="card-title">Jing-do Beef <img src="images/china.jpg" alt="China Flag" style="width: 20px; height: auto; margin-left: 5px;border-radius: 0;"></h5>
+            <p class="card-text">Crisped beef, carrots, dry pepper and a sweet and sour sauce.</p>
+            <p><strong>19 USD</strong></p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button class="btn btn-secondary" onclick="decreaseQuantity(11)">-</button>
+                <span id="quantity11">0</span>
+                <button class="btn btn-secondary" onclick="increaseQuantity(11)">+</button>
+              </div>
+              <button class="btn btn-success" onclick="addToCart('Jing-do Beef', 19, 11)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+		</div>
+  </div>
+ </div>
+
+  <footer>
+  <div class="container d-flex justify-content-between align-items-center">
+	<a href="https://wa.me/81131400" target="_blank" class="btn btn-link">
+        <i class="fab fa-whatsapp" style="font-size: 32px; 	color: white;"></i>
+    </a>
+    <a href="https://www.instagram.com/bamboolebanon" target="_blank">
+      <i class="fab fa-instagram" style="font-size: 30px; color: white;"></i>
+    </a>
+    <a href="https://www.facebook.com/bamboolebanon" target="_blank" class="ms-3">
+      <i class="fab fa-facebook" style="font-size: 30px; color: white;"></i>
+    </a>
+    <p class="mx-auto mb-0">&copy; COPYRIGHTS @ Joy Al Ahel 2024 Bamboo Asian Cuisine.</p>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+<script>
+    // Track the quantity of each salad
+    let quantities = {};
+	for (let i=1; i<=11; i++){
+	quantities[i]=0;}
+
+    // Increase the quantity
+    function increaseQuantity(saladId) {
+      quantities[saladId]++;
+      document.getElementById("quantity" + saladId).innerText = quantities[saladId];
+    }
+
+    // Decrease the quantity
+    function decreaseQuantity(saladId) {
+      if (quantities[saladId] > 0) {
+        quantities[saladId]--;
+        document.getElementById("quantity" + saladId).innerText = quantities[saladId];
+      }
+    }
+
+    // Add to cart function
+function addToCart(saladName, price, saladId) {
+    let quantity = quantities[saladId];
+    if (quantity > 0) {
+        // Create a cart item object
+        const cartItem = { name: saladName, price: price, quantity: quantity };
+
+        // Retrieve existing cart from localStorage or create a new one
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+        // Add the new item to the cart
+        cart.push(cartItem);
+
+        // Save the updated cart back to localStorage
+        localStorage.setItem('cart', JSON.stringify(cart));
+
+        alert(quantity + " " + saladName + "(s) added to the cart. Total: $" + (quantity * price).toFixed(2));
+        
+        // Reset quantity after adding to cart
+        quantities[saladId] = 0; // Reset quantity after adding to cart
+        document.getElementById("quantity" + saladId).innerText = quantities[saladId]; // Update display
+    } else {
+        alert("Please select a quantity before adding to the cart.");
+    }
+}
+</script>
+</body>
+</html>

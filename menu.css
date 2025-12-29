@@ -1,0 +1,147 @@
+ .content {
+      flex: 1;
+    }
+
+    header {
+      padding: 0;
+      margin-bottom: 0; /* Ensure there's no margin between the header and the navbar */
+    }
+
+    nav {
+      background-color: #506b4e;
+      margin-top: 0; 
+      padding-top: 0; 
+    }
+
+    .header-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo-container {
+      margin-right: 10px;
+    }
+
+    .title-container {
+      flex-grow: 1; /* Allow the title to take up remaining space */
+      text-align: center;
+    }
+
+    .cart-icon {
+      font-size: 24px;
+      color: white;
+    }
+
+    footer {
+      background-color: #519265;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+	  width: 100%;
+    }
+
+    .logo {
+      height: 60px; 
+    }
+	 nav {
+      background-color: #506b4e; 
+      margin-top: 0; /* Remove space above the navigation */
+    }
+	   nav .nav-link {
+      color: white !important;
+    }
+	 nav .nav-link:hover {
+      color: #519265; 
+    }
+	h1 {
+      color: white; 
+      font-family: 'Times New Roman', Times, serif; 
+      font-size: 50px;
+    }
+	
+.navbar .dropdown-menu {
+    background-color: #f8f9fa;
+    border: 1px solid #506b4e; 
+}
+
+.navbar .dropdown-item {
+    color: #506b4e;
+}
+
+.navbar .dropdown-item:hover {
+    background-color: #506b4e; 
+    color: white;
+}
+
+.navbar .dropdown-item:focus {
+    background-color: #506b4e; 
+    color: white;
+}
+
+.card img {
+    border-radius: 15px 15px 0 0; /* Rounded corners for the image */
+}
+
+.card-body {
+    background-color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1.5rem; /* Increase font size for title */
+    font-weight: bold; 
+    color: #506b4e;
+}
+
+.card-text {
+    font-size: 1rem; /* Font size for description */
+    color: #333; 
+    margin-bottom: 15px; 
+}
+.card {
+    border: 2px solid #b9d3c1; 
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Shadow effect */
+    overflow: hidden; /* Ensure content doesn't overflow */
+    transition: transform 0.3s, box-shadow 0.3s; /* Smooth transition for hover effects */
+}
+.card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Shadow effect on hover */
+}
+
+.btn {
+    border-radius: 20px; /* Rounded buttons */
+    padding: 10px 20px; /* Add padding to buttons */
+    font-weight: bold; /* Make button text bold */
+}
+
+.btn-success {
+  background-color: #556853; 
+  border-color: #556853	; 
+  color: #fff; 
+}
+
+.btn-success:hover {
+  background-color: #687966; 
+  border-color: #687966; 
+}
+h3 {
+    color: #417551;
+    padding: 10px; 
+    margin: 20px 0; 
+    border-bottom: 3px solid #417551; /* Underline with a solid border */
+    font-weight: bold; 
+    font-family: 'Georgia', serif;
+    text-align: center;
+    transition: color 0.3s ease;
+}
+
+body {
+    background-image: url('images/duplicated_image_vertical_rotated.jpeg');
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+}
